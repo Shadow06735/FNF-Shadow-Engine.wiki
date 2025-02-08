@@ -19,7 +19,7 @@ After that, open the game up and go to freeplay. Scroll to the song you want, an
 
 ![image](https://github.com/user-attachments/assets/479aabdc-f7ed-43d1-9442-18186a84c9b9)
 
-### Caculating The Star Bar Score
+## Caculating The Star Bar Score
 In Shadow Engine, instead of letting the game choose the score for each rating in a song, I decided to allow modders to customize their own score. Head over to the "Star Bar" tab in charting state, and you should see something like this:
 
 ![image](https://github.com/user-attachments/assets/dc2b5e63-3dc6-4265-843e-09b72e780b0a)
@@ -36,7 +36,7 @@ Or, if your lazy and don't want to do any math, put any value you want.
 
 Congrats! You have now added the star system into your own song.
 
-### Adding an achievement for a week based on the star system
+## Adding an achievement for a week based on the star system
 If you want to add an achievement for your own week after gaining the maximum amount of stars possible for that song, first, create your achievement file. Name it `yourweeknamehere_fullstar`.
 
 Go to `Achievements.hx`, and add your achievement anywhere.
