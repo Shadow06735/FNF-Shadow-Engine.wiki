@@ -14,3 +14,7 @@ Additionally, you can get achievements for getting all 15 stars for the 7 main w
 To start, first add your songs to the data and song folders, either in the assets folder or the mods folder. For this tutorial, I'll load a shitty old mod of mines that I made back in June 2024.
 
 ![image](https://github.com/user-attachments/assets/fa0af939-1509-432d-b5f2-8483b679413b)
+
+After that, open the game up and go to freeplay. Scroll to the song you want, and change your playback rate to 3x and enable botplay, just to make things easier.
+
+![image](https://github.com/user-attachments/assets/479aabdc-f7ed-43d1-9442-18186a84c9b9)
