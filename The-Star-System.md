@@ -5,3 +5,12 @@ How many stars you earn in a song is displayed on the star bar, as shown below:
 (Left: Normal Star Bar / Right: Pixel Star Bar)
 
 ![starbar](https://github.com/user-attachments/assets/62cd37f6-3ab6-4fea-8aec-89bd42319a0a) ![starbar-pixel](https://github.com/user-attachments/assets/42e7a787-e184-4176-9d52-3ad677b3ad1a)
+
+Additionally, you can get achievements for getting all 15 stars for the 7 main weeks on **hard mode**.
+
+![star achievements](https://github.com/user-attachments/assets/a6de18ad-4b5b-494c-b18a-a336dc1f4d4c)
+
+# How do I use the system in my mod?
+To start, first add your songs to the data and song folders, either in the assets folder or the mods folder. For this tutorial, I'll load a shitty old mod of mines that I made back in June 2024.
+
+![image](https://github.com/user-attachments/assets/fa0af939-1509-432d-b5f2-8483b679413b)
