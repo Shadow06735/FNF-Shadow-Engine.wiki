@@ -12,7 +12,7 @@ Swaps the notes and icon's positions.
 ### showOnlyStrums()
 Hides the current hud elements except for the strums.
 - showOnlyStrum(true) - hides mostly everything (set to true by default if left empty).
-- showOnlyStrum(false) - sets everything back to visible, if not affected by any settings (hideHud).
+- showOnlyStrum(false) - sets everything back to visible, if not affected by any settings (ex: hideHud).
 
 ### playerStrumsVisible()
 Determines if the player's strums should be visible.
