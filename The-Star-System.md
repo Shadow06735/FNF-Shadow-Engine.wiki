@@ -49,6 +49,6 @@ If your week has less or more than 15 stars, go to `Playstate.hx` and find where
 
 Create a condition that handles the achievement differently if the number of stars you gained is not 15, similar to shown below:
 
-![image](https://github.com/user-attachments/assets/4b7a9777-2d5e-4de1-8fb9-ac731d670e6a)
+![image](https://github.com/user-attachments/assets/5dd6ffd8-42e9-4cd0-8186-ebd407ef966c)
 
 Congrats! You have added an achievement for your week based on the star system.
