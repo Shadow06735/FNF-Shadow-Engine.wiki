@@ -8,6 +8,7 @@ Swaps the notes and icon's positions.
 - flipHud(false) - reverses the hud back to normal.
 
 **NOTE:** the strums do not swap back if called false, only the icons and healthbar do as of now.
+
 **NOTE 2:** the strums won't swap if there's dialogue in the song as of now.
 
 ### showOnlyStrums()
