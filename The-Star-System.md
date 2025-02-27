@@ -1,5 +1,5 @@
 # What is the Star System?
-The star system is a new scoring system, exclusive to Shadow Engine, that displays how many stars you gain each song or week (max of 5 per song). The star system is inspired by Ubisoft's hit game **Just Dance's** star system.
+The star system is a new scoring system, exclusive to Shadow Engine, that displays how many stars you gain each song or week (max of 5 per song). The star system is based off Ubisoft's game **Just Dance**.
 
 How many stars you earn in a song is displayed on the star bar, as shown below:
 (Left: Normal Star Bar / Right: Pixel Star Bar)
